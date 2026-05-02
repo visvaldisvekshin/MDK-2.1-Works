@@ -1,0 +1,32 @@
+C:\Users\Студент\Desktop\CalculatorApp\Reg Form\Reg Form\bin\Debug\net8.0-windows\Reg Form.exe
+C:\Users\Студент\Desktop\CalculatorApp\Reg Form\Reg Form\bin\Debug\net8.0-windows\Reg Form.deps.json
+C:\Users\Студент\Desktop\CalculatorApp\Reg Form\Reg Form\bin\Debug\net8.0-windows\Reg Form.runtimeconfig.json
+C:\Users\Студент\Desktop\CalculatorApp\Reg Form\Reg Form\bin\Debug\net8.0-windows\Reg Form.dll
+C:\Users\Студент\Desktop\CalculatorApp\Reg Form\Reg Form\bin\Debug\net8.0-windows\Reg Form.pdb
+C:\Users\Студент\Desktop\CalculatorApp\Reg Form\Reg Form\obj\Debug\net8.0-windows\Reg_Form.Form1.resources
+C:\Users\Студент\Desktop\CalculatorApp\Reg Form\Reg Form\obj\Debug\net8.0-windows\Reg Form.csproj.GenerateResource.cache
+C:\Users\Студент\Desktop\CalculatorApp\Reg Form\Reg Form\obj\Debug\net8.0-windows\Reg Form.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Студент\Desktop\CalculatorApp\Reg Form\Reg Form\obj\Debug\net8.0-windows\Reg Form.AssemblyInfoInputs.cache
+C:\Users\Студент\Desktop\CalculatorApp\Reg Form\Reg Form\obj\Debug\net8.0-windows\Reg Form.AssemblyInfo.cs
+C:\Users\Студент\Desktop\CalculatorApp\Reg Form\Reg Form\obj\Debug\net8.0-windows\Reg Form.csproj.CoreCompileInputs.cache
+C:\Users\Студент\Desktop\CalculatorApp\Reg Form\Reg Form\obj\Debug\net8.0-windows\Reg Form.dll
+C:\Users\Студент\Desktop\CalculatorApp\Reg Form\Reg Form\obj\Debug\net8.0-windows\refint\Reg Form.dll
+C:\Users\Студент\Desktop\CalculatorApp\Reg Form\Reg Form\obj\Debug\net8.0-windows\Reg Form.pdb
+C:\Users\Студент\Desktop\CalculatorApp\Reg Form\Reg Form\obj\Debug\net8.0-windows\Reg Form.genruntimeconfig.cache
+C:\Users\Студент\Desktop\CalculatorApp\Reg Form\Reg Form\obj\Debug\net8.0-windows\ref\Reg Form.dll
+\\HVSERV-01\Share\ИС-31\МДК 02.01 Технология разработки программного обеспечения\Работы\Векшин Всеволод\Задание 16\CalculatorApp\Reg Form\Reg Form\bin\Debug\net8.0-windows\Reg Form.exe
+\\HVSERV-01\Share\ИС-31\МДК 02.01 Технология разработки программного обеспечения\Работы\Векшин Всеволод\Задание 16\CalculatorApp\Reg Form\Reg Form\bin\Debug\net8.0-windows\Reg Form.deps.json
+\\HVSERV-01\Share\ИС-31\МДК 02.01 Технология разработки программного обеспечения\Работы\Векшин Всеволод\Задание 16\CalculatorApp\Reg Form\Reg Form\bin\Debug\net8.0-windows\Reg Form.runtimeconfig.json
+\\HVSERV-01\Share\ИС-31\МДК 02.01 Технология разработки программного обеспечения\Работы\Векшин Всеволод\Задание 16\CalculatorApp\Reg Form\Reg Form\bin\Debug\net8.0-windows\Reg Form.dll
+\\HVSERV-01\Share\ИС-31\МДК 02.01 Технология разработки программного обеспечения\Работы\Векшин Всеволод\Задание 16\CalculatorApp\Reg Form\Reg Form\bin\Debug\net8.0-windows\Reg Form.pdb
+\\HVSERV-01\Share\ИС-31\МДК 02.01 Технология разработки программного обеспечения\Работы\Векшин Всеволод\Задание 16\CalculatorApp\Reg Form\Reg Form\obj\Debug\net8.0-windows\Reg_Form.Form1.resources
+\\HVSERV-01\Share\ИС-31\МДК 02.01 Технология разработки программного обеспечения\Работы\Векшин Всеволод\Задание 16\CalculatorApp\Reg Form\Reg Form\obj\Debug\net8.0-windows\Reg Form.csproj.GenerateResource.cache
+\\HVSERV-01\Share\ИС-31\МДК 02.01 Технология разработки программного обеспечения\Работы\Векшин Всеволод\Задание 16\CalculatorApp\Reg Form\Reg Form\obj\Debug\net8.0-windows\Reg Form.GeneratedMSBuildEditorConfig.editorconfig
+\\HVSERV-01\Share\ИС-31\МДК 02.01 Технология разработки программного обеспечения\Работы\Векшин Всеволод\Задание 16\CalculatorApp\Reg Form\Reg Form\obj\Debug\net8.0-windows\Reg Form.AssemblyInfoInputs.cache
+\\HVSERV-01\Share\ИС-31\МДК 02.01 Технология разработки программного обеспечения\Работы\Векшин Всеволод\Задание 16\CalculatorApp\Reg Form\Reg Form\obj\Debug\net8.0-windows\Reg Form.AssemblyInfo.cs
+\\HVSERV-01\Share\ИС-31\МДК 02.01 Технология разработки программного обеспечения\Работы\Векшин Всеволод\Задание 16\CalculatorApp\Reg Form\Reg Form\obj\Debug\net8.0-windows\Reg Form.csproj.CoreCompileInputs.cache
+\\HVSERV-01\Share\ИС-31\МДК 02.01 Технология разработки программного обеспечения\Работы\Векшин Всеволод\Задание 16\CalculatorApp\Reg Form\Reg Form\obj\Debug\net8.0-windows\Reg Form.dll
+\\HVSERV-01\Share\ИС-31\МДК 02.01 Технология разработки программного обеспечения\Работы\Векшин Всеволод\Задание 16\CalculatorApp\Reg Form\Reg Form\obj\Debug\net8.0-windows\refint\Reg Form.dll
+\\HVSERV-01\Share\ИС-31\МДК 02.01 Технология разработки программного обеспечения\Работы\Векшин Всеволод\Задание 16\CalculatorApp\Reg Form\Reg Form\obj\Debug\net8.0-windows\Reg Form.pdb
+\\HVSERV-01\Share\ИС-31\МДК 02.01 Технология разработки программного обеспечения\Работы\Векшин Всеволод\Задание 16\CalculatorApp\Reg Form\Reg Form\obj\Debug\net8.0-windows\Reg Form.genruntimeconfig.cache
+\\HVSERV-01\Share\ИС-31\МДК 02.01 Технология разработки программного обеспечения\Работы\Векшин Всеволод\Задание 16\CalculatorApp\Reg Form\Reg Form\obj\Debug\net8.0-windows\ref\Reg Form.dll

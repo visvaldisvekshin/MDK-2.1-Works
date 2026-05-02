@@ -1,0 +1,2 @@
+user.name=Vsevolod Vekshin
+user.email=wsewolodwekshin@gmail.com

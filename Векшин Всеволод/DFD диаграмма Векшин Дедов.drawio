@@ -1,0 +1,139 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36" version="29.3.0">
+  <diagram name="Страница — 1" id="kRIJdgMhegALvpK43sWi">
+    <mxGraphModel dx="1106" dy="669" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="-kPawjxF9Wg16FzLXG2J-18" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fillColor=#d5e8d4;strokeColor=#82b366;curved=1;entryX=0.013;entryY=0.663;entryDx=0;entryDy=0;entryPerimeter=0;" target="vzwVfgL5qtHvUFSWhPj2-4" value="Написание отзыва">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="370" />
+            </Array>
+            <mxPoint x="560" y="380" as="sourcePoint" />
+            <mxPoint x="710" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-kPawjxF9Wg16FzLXG2J-24" edge="1" parent="1" source="-kPawjxF9Wg16FzLXG2J-52" style="endArrow=classic;html=1;rounded=0;fillColor=#dae8fc;strokeColor=#6c8ebf;curved=1;exitX=0.922;exitY=0.733;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="-kPawjxF9Wg16FzLXG2J-54" value="Передача данных о&amp;nbsp;&lt;div&gt;местоположении заказа&lt;/div&gt;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="120" />
+              <mxPoint x="760" y="130" />
+            </Array>
+            <mxPoint x="630" y="240" as="sourcePoint" />
+            <mxPoint x="772" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-kPawjxF9Wg16FzLXG2J-25" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Оформление заказа" vertex="1">
+          <mxGeometry height="80" width="80" x="350" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="-kPawjxF9Wg16FzLXG2J-26" edge="1" parent="1" source="-kPawjxF9Wg16FzLXG2J-25" style="endArrow=classic;html=1;rounded=0;fillColor=#dae8fc;strokeColor=#6c8ebf;curved=1;entryX=0.022;entryY=0.356;entryDx=0;entryDy=0;entryPerimeter=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="-kPawjxF9Wg16FzLXG2J-52" value="Данные о заказе">
+          <mxGeometry height="50" relative="1" width="50" x="-0.3111" y="-19" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="480" y="50" />
+            </Array>
+            <mxPoint x="450" y="200" as="sourcePoint" />
+            <mxPoint x="550" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-kPawjxF9Wg16FzLXG2J-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Пользователь" vertex="1">
+          <mxGeometry height="30" width="120" x="190" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="-kPawjxF9Wg16FzLXG2J-28" edge="1" parent="1" source="-kPawjxF9Wg16FzLXG2J-27" style="endArrow=classic;html=1;rounded=0;fillColor=#dae8fc;strokeColor=#6c8ebf;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="-kPawjxF9Wg16FzLXG2J-25" value="Выбор заказа">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="250" />
+            </Array>
+            <mxPoint x="240" y="320" as="sourcePoint" />
+            <mxPoint x="370" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-kPawjxF9Wg16FzLXG2J-33" edge="1" parent="1" source="-kPawjxF9Wg16FzLXG2J-53" style="endArrow=classic;html=1;rounded=0;fillColor=#dae8fc;strokeColor=#6c8ebf;curved=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0;exitY=0;exitDx=0;exitDy=0;" target="-kPawjxF9Wg16FzLXG2J-27" value="Передача данн&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;ых о личном профиле&lt;/span&gt;">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="490" />
+            </Array>
+            <mxPoint x="240" y="610" as="sourcePoint" />
+            <mxPoint x="220" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-kPawjxF9Wg16FzLXG2J-45" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fillColor=#a20025;strokeColor=#6F0000;strokeWidth=2;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="770" y="519" as="sourcePoint" />
+            <mxPoint x="930" y="519" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-kPawjxF9Wg16FzLXG2J-46" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fillColor=#a20025;strokeColor=#6F0000;strokeWidth=2;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="770" y="570" as="sourcePoint" />
+            <mxPoint x="930" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-kPawjxF9Wg16FzLXG2J-49" edge="1" parent="1" source="vzwVfgL5qtHvUFSWhPj2-4" style="endArrow=classic;html=1;rounded=0;fillColor=#a20025;strokeColor=#6F0000;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="Передача данных о товаре и его отзывах">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="840" y="424.76" />
+            </Array>
+            <mxPoint x="800" y="394.76" as="sourcePoint" />
+            <mxPoint x="850" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-kPawjxF9Wg16FzLXG2J-51" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fillColor=#a20025;strokeColor=#6F0000;entryX=1;entryY=1;entryDx=0;entryDy=0;curved=1;" target="-kPawjxF9Wg16FzLXG2J-53" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="740" y="670" />
+            </Array>
+            <mxPoint x="850" y="570" as="sourcePoint" />
+            <mxPoint x="650" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-kPawjxF9Wg16FzLXG2J-52" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Отслеживание заказа" vertex="1">
+          <mxGeometry height="90" width="90" x="560" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="-kPawjxF9Wg16FzLXG2J-53" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Управление личным кабинетом" vertex="1">
+          <mxGeometry height="90" width="90" x="210" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="-kPawjxF9Wg16FzLXG2J-54" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Получение заказа" vertex="1">
+          <mxGeometry height="80" width="80" x="800" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="-kPawjxF9Wg16FzLXG2J-59" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="Хранилище данных о товаре" vertex="1">
+          <mxGeometry height="20" width="210" x="750" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="-kPawjxF9Wg16FzLXG2J-60" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="Хранилище данных о отзывах по нему" vertex="1">
+          <mxGeometry height="20" width="210" x="750" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="vzwVfgL5qtHvUFSWhPj2-3" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="40" width="160" x="400" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="-kPawjxF9Wg16FzLXG2J-2" edge="1" parent="vzwVfgL5qtHvUFSWhPj2-3" style="endArrow=none;html=1;rounded=0;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint as="sourcePoint" />
+            <mxPoint x="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-kPawjxF9Wg16FzLXG2J-4" edge="1" parent="vzwVfgL5qtHvUFSWhPj2-3" style="endArrow=none;html=1;rounded=0;fillColor=#d5e8d4;strokeColor=#82b366;strokeWidth=2;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint y="40" as="sourcePoint" />
+            <mxPoint x="160" y="40" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-kPawjxF9Wg16FzLXG2J-6" parent="vzwVfgL5qtHvUFSWhPj2-3" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="Пользовательский профиль" vertex="1">
+          <mxGeometry height="20" width="60" x="50" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="vzwVfgL5qtHvUFSWhPj2-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Публикация отзыва о товаре" vertex="1">
+          <mxGeometry height="80" width="80" x="800" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="vzwVfgL5qtHvUFSWhPj2-5" edge="1" parent="1" source="-kPawjxF9Wg16FzLXG2J-54" style="endArrow=classic;html=1;rounded=0;fillColor=#d5e8d4;strokeColor=#82b366;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="Id заказа">
+          <mxGeometry height="50" relative="1" width="50" x="-0.013" y="-16" as="geometry">
+            <mxPoint x="-1" as="offset" />
+            <Array as="points">
+              <mxPoint x="700" y="310" />
+            </Array>
+            <mxPoint x="880" y="240" as="sourcePoint" />
+            <mxPoint x="480" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
